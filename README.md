@@ -13,7 +13,9 @@ git clone https://github.com/Beedb/Ded-HUB.git
 cd Ded-HUB
 ```
 
-Abra o `index.html` no navegador. O Google Fonts e o Font Awesome precisam de internet pra carregar as fontes e os ícones.
+Abra o arquivo `DedHUB_B&W.html` no navegador. Para abrir a outra versão, salve uma cópia de `DedHUB_DarkRed` com a extensão `.html`.
+
+O Google Fonts e o Font Awesome precisam de internet pra carregar as fontes e os ícones.
 
 ## Sugestões
 
