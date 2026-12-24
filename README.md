@@ -1,6 +1,6 @@
 <img src="assets/header.svg" alt="Ded Hub" width="100%">
 
-Juntei aqui os materiais gratuitos de HTML e CSS que eu uso para estudar. São 68 links, cada um com nível, tipo e idioma, para achar rápido o que serve agora.
+Juntei aqui os materiais gratuitos de HTML e CSS que eu uso para estudar. São 58 links, cada um com nível, tipo e idioma, para achar rápido o que serve agora.
 
 ## O que tem no site
 
