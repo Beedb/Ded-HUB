@@ -73,6 +73,7 @@
 
   function duvida(r) {
     return '<li class="item duvida">' +
+      '<p class="item-site">' + esc(r.site) + '</p>' +
       '<h3><a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + esc(r.titulo) + '</a></h3>' +
       '<p class="item-desc">' + esc(r.desc) + '</p>' +
       '</li>';
