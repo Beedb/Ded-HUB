@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ded Hub</title>
+<meta name="description" content="Materiais gratuitos de HTML e CSS que o Ded usa para estudar, separados por nível, tipo e idioma.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css">
+<script>
+  // aplica o tema salvo antes de desenhar a página, para não piscar
+  (function () {
+    var t = localStorage.getItem('dedhub-tema');
+    var c = localStorage.getItem('dedhub-cor');
+    if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'escuro' : 'claro';
+    document.documentElement.dataset.tema = t;
+    document.documentElement.dataset.cor = c || 'vinho';
+  })();
+</script>
+</head>
+<body>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="topo-linha">
+    <a class="marca" href="#inicio">Ded Hub</a>
+    <div class="ajustes">
+      <button type="button" id="botao-cor" class="ajuste" aria-label="Trocar a cor de destaque">Vinho</button>
+      <button type="button" id="botao-tema" class="ajuste" aria-label="Trocar entre claro e escuro">Escuro</button>
+    </div>
+  </div>
+  <p class="subtitulo">O que eu uso para estudar HTML e CSS. Tudo gratuito.</p>
+  <label class="busca">
+    <span class="sr">Buscar material</span>
+    <input type="search" id="busca" placeholder="Buscar: flexbox, grid" autocomplete="off">
+    <kbd>/</kbd>
+  </label>
+  <nav class="abas" aria-label="Seções">
+    <a href="#inicio" data-secao="inicio">Início</a>
+    <a href="#html" data-secao="html">HTML</a>
+    <a href="#css" data-secao="css">CSS</a>
+    <a href="#ferramentas" data-secao="ferramentas">Ferramentas</a>
+    <a href="#pratica" data-secao="pratica">Prática</a>
+    <a href="#duvidas" data-secao="duvidas">Dúvidas</a>
+    <a href="#sobre" data-secao="sobre">Sobre</a>
+  </nav>
+</header>
+
+<div class="corpo">
+
+  <details class="filtros" id="filtros" open>
+    <summary>Filtros</summary>
+    <div class="filtro-grupo" data-grupo="nivel">
+      <h2>Nível</h2>
+      <ul></ul>
+    </div>
+    <div class="filtro-grupo" data-grupo="tipo">
+      <h2>Tipo</h2>
+      <ul></ul>
+    </div>
+    <div class="filtro-grupo" data-grupo="idioma">
+      <h2>Idioma</h2>
+      <ul></ul>
+    </div>
+    <button type="button" class="limpar" id="limpar">Limpar filtros</button>
+  </details>
+
+  <main id="conteudo" tabindex="-1">
+
+    <section class="pagina" id="pagina-inicio">
+      <h1>Por onde começar</h1>
+      <p class="intro">Juntei aqui os links que eu fui guardando enquanto estudava. A ordem que eu sigo é esta: primeiro a estrutura, depois o estilo, depois o layout.</p>
+
+      <ol class="trilha" aria-label="Ordem sugerida de estudo">
+        <li><a href="#html"><code>&lt;html&gt;</code><span>estrutura da página, tags e atributos</span></a></li>
+        <li class="n1"><a href="#css"><code>&lt;style&gt;</code><span>cor, fonte, box model e unidades</span></a></li>
+        <li class="n2"><a href="#css" data-busca="flexbox"><code>display: flex</code><span>layout em uma direção</span></a></li>
+        <li class="n2"><a href="#css" data-busca="grid"><code>display: grid</code><span>layout em linhas e colunas</span></a></li>
+        <li class="n1"><a href="#pratica"><code>/* prática */</code><span>jogos e projetos pequenos</span></a></li>
+      </ol>
+
+      <div class="sorteio-cabeca">
+        <h2>Quatro para abrir hoje</h2>
+        <button type="button" class="sortear" id="sortear">Sortear outros</button>
+      </div>
+      <ul class="lista" id="lista-sorteio"></ul>
+    </section>
+
+    <section class="pagina" id="pagina-html">
+      <h1>HTML</h1>
+      <p class="intro">A estrutura da página. Se está começando, filtre por Iniciante.</p>
+      <p class="contagem" aria-live="polite"></p>
+      <ul class="lista"></ul>
+    </section>
+
+    <section class="pagina" id="pagina-css">
+      <h1>CSS</h1>
+      <p class="intro">A aparência: cores, fontes, espaçamento e layout. Box model e unidades primeiro, Flexbox e Grid depois.</p>
+      <p class="contagem" aria-live="polite"></p>
+      <ul class="lista"></ul>
+    </section>
+
+    <section class="pagina" id="pagina-ferramentas">
+      <h1>Ferramentas</h1>
+      <p class="intro">Fontes, frameworks, editores online e listas grandes de cursos mantidas por outras pessoas.</p>
+      <p class="contagem" aria-live="polite"></p>
+      <ul class="lista"></ul>
+    </section>
+
+    <section class="pagina" id="pagina-pratica">
+      <h1>Prática</h1>
+      <p class="intro">Para fixar o que leu. Os jogos de Flexbox e Grid levam uma tarde cada.</p>
+      <p class="contagem" aria-live="polite"></p>
+      <ul class="lista"></ul>
+    </section>
+
+    <section class="pagina" id="pagina-duvidas">
+      <h1>Dúvidas</h1>
+      <p class="intro">Perguntas que aparecem toda hora no fórum da Alura. Cada uma leva para a discussão completa.</p>
+      <ul class="lista lista-duvidas"></ul>
+    </section>
+
+    <section class="pagina" id="pagina-busca">
+      <h1>Busca</h1>
+      <p class="contagem" aria-live="polite"></p>
+      <ul class="lista"></ul>
+    </section>
+
+    <section class="pagina texto" id="pagina-sobre">
+      <h1>Sobre</h1>
+      <p>Eu sou o Ded e montei este site para não perder os links que uso nos estudos. Só entra material gratuito, de fontes como MDN, W3Schools, Alura, CSS-Tricks, freeCodeCamp e The Odin Project.</p>
+      <p>Cada material tem nível, tipo e idioma, e os filtros do lado esquerdo usam essas três coisas. A busca procura no título, na descrição e no nome do site, em todas as seções ao mesmo tempo.</p>
+      <p>Conhece um material bom que não está aqui? Abra uma <a href="https://github.com/Beedb/Ded-HUB/issues">issue no GitHub</a> com o link.</p>
+
+      <h2>Listas de outras pessoas que eu uso</h2>
+      <ul class="creditos">
+        <li><a href="https://github.com/DevFernandoCruz">Fernando Cruz</a>, do DevCursosBrasil, uma lista de cursos gratuitos para quem programa em português.</li>
+        <li><a href="https://github.com/bradtraversy">Brad Traversy</a>, do 50 Projects 50 Days e do canal Traversy Media.</li>
+        <li><a href="https://github.com/EbookFoundation">EbookFoundation</a>, que mantém o Free Programming Books.</li>
+        <li><a href="https://github.com/freeCodeCamp">freeCodeCamp</a>, que deixa o currículo inteiro aberto.</li>
+        <li><a href="https://github.com/AllThingsSmitty">Matt Smith</a>, do CSS Protips.</li>
+      </ul>
+    </section>
+
+  </main>
+</div>
+
+<footer class="rodape">
+  <p>Ded Hub, feito pelo Ded. <a href="https://github.com/Beedb/Ded-HUB">Código no GitHub</a>.</p>
+</footer>
+
+<script src="js/recursos.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
