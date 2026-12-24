@@ -1,48 +1,28 @@
-# Ded Hub HTML
+<img src="assets/header.svg" alt="Ded Hub" width="100%">
 
-[![Status](https://img.shields.io/badge/status-active-success)]()
-[![License](https://img.shields.io/badge/license-educational-blue)]()
-[![Tech](https://img.shields.io/badge/stack-HTML%20%7C%20CSS%20%7C%20JS-orange)]()
-[![Responsive](https://img.shields.io/badge/responsive-yes-brightgreen)]()
+# Ded Hub
 
-Ded Hub HTML é um hub de estudos front-end que centraliza recursos gratuitos de HTML, CSS e JavaScript, organizados por nível, tipo de conteúdo e idioma.
+Comecei a estudar front-end e meus links viviam espalhados entre favoritos, abas abertas e anotações. O Ded Hub é onde eu juntei tudo: materiais gratuitos de HTML, CSS e JavaScript, separados por nível (iniciante, intermediário e avançado), por tipo de conteúdo e por idioma.
 
----
+O site tem quatro abas (HTML, CSS, Ferramentas e Dúvidas), filtros, modo escuro que fica salvo no navegador e funciona no celular.
 
-## Sobre o projeto
+## Ordem que eu sigo
 
-O objetivo é fornecer um ambiente simples e eficiente para estudar front-end, reunindo conteúdos confiáveis em uma interface organizada e intuitiva.
+1. HTML, pra montar a estrutura
+2. CSS, pra estilizar
+3. Flexbox, pra organizar o layout
+4. Prática e as dúvidas que vão aparecendo
 
-Os materiais são filtráveis e categorizados, permitindo uma progressão estruturada no aprendizado.
+## Como rodar
 
----
+É HTML, CSS e JavaScript puro, então não tem nada pra instalar. Clone o repositório e abra o `index.html` no navegador:
 
-## Funcionalidades
+```bash
+git clone https://github.com/Beedb/Ded-HUB.git
+```
 
-- Organização por nível (iniciante, intermediário, avançado)  
-- Filtros por tipo de conteúdo e idioma  
-- Navegação por abas (HTML, CSS, Ferramentas e Dúvidas)  
-- Dark mode com persistência via localStorage  
-- Interface responsiva  
-- Renderização dinâmica dos conteúdos  
+Usa Google Fonts e Font Awesome, então precisa de internet pra carregar as fontes e os ícones.
 
----
+## Sugestões
 
-## Tecnologias
-
-- HTML5  
-- CSS3 (variáveis, responsividade)  
-- JavaScript (DOM, filtros dinâmicos)  
-- Google Fonts  
-- Font Awesome  
-
----
-
-## Estrutura de aprendizado
-
-1. HTML (estrutura)  
-2. CSS (estilização)  
-3. Layout (Flexbox)  
-4. Prática e resolução de dúvidas  
-
----
+Se você conhece um material bom e gratuito que não está aqui, abre uma [issue](https://github.com/Beedb/Ded-HUB/issues) com o link.
